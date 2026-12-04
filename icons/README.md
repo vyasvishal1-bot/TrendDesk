@@ -1,0 +1,1 @@
+TrendDesk application icons
